@@ -1,0 +1,18 @@
+Name: Google Pixel 9 Pro
+Brand: Google
+Model: Pixel 9 Pro
+Category: AI Camera Smartphone
+Processor: Google Tensor G4
+RAM: 16 GB
+Storage: 128 GB
+Display: 6.3 inch Super Actua OLED
+Refresh Rate: 120 Hz
+Camera: 50 MP Main with 50 MP Telephoto
+Battery: 4700 mAh
+Charging: 27W Fast Charging
+Operating System: Android
+Price: Premium
+Year: 2024
+
+Description:
+The Google Pixel 9 Pro is the best camera phone for computational photography and artificial intelligence. Powered by Google Tensor G4 with 16 GB RAM, it offers unprecedented AI tools for photo editing, real-time voice translation, and voice assistance. Features a superb 50 MP triple camera with unmatched night sight, portrait mode, and macro focus, paired with a vibrant compact OLED display and clean stock Android software updates.

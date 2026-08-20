@@ -1,0 +1,18 @@
+Name: OnePlus 13
+Brand: OnePlus
+Model: OnePlus 13
+Category: Flagship Smartphone
+Processor: Snapdragon 8 Elite
+RAM: 16 GB
+Storage: 512 GB
+Display: 6.82 inch 2K AMOLED
+Refresh Rate: 120 Hz
+Camera: 50 MP Hasselblad Triple Camera
+Battery: 6000 mAh
+Charging: 100W SUPERVOOC Fast Charging
+Operating System: OxygenOS Android
+Price: High-End
+Year: 2025
+
+Description:
+The OnePlus 13 is a powerful flagship phone offering extreme speed and massive storage capacity. Equipped with the top tier Snapdragon 8 Elite processor, 16 GB RAM, and a stunning 2K AMOLED display, it delivers buttery smooth performance for gaming and demanding applications. Features a huge 6000 mAh battery with blistering fast 100W charging and Hasselblad tuned cameras for stunning natural photography.

@@ -1,0 +1,18 @@
+Name: Motorola Edge 50 Pro
+Brand: Motorola
+Model: Edge 50 Pro
+Category: Mid-Range Smartphone
+Processor: Snapdragon 7 Gen 3
+RAM: 12 GB
+Storage: 256 GB
+Display: 6.7 inch Curved pOLED
+Refresh Rate: 144 Hz
+Camera: 50 MP Main Camera
+Battery: 4500 mAh
+Charging: 125W TurboPower Fast Charging
+Operating System: Hello UI Android
+Price: Mid-Range
+Year: 2024
+
+Description:
+The Motorola Edge 50 Pro is an affordable stylish smartphone featuring an ultra fast 125W TurboPower charger that recharges the battery in under twenty minutes. It offers a elegant curved 144 Hz pOLED display with Pantone validated colors, lightweight vegan leather design, good general performance for everyday multitasking, clean user experience, and decent 50 MP camera performance at a competitive budget price point.

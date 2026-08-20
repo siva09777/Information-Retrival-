@@ -1,0 +1,18 @@
+Name: iPhone 16 Pro Max
+Brand: Apple
+Model: iPhone 16 Pro Max
+Category: Flagship Smartphone
+Processor: A18 Pro
+RAM: 8 GB
+Storage: 256 GB
+Display: 6.9 inch Super Retina XDR OLED
+Refresh Rate: 120 Hz
+Camera: 48 MP Fusion Camera
+Battery: 4685 mAh
+Charging: 30W Fast Charging
+Operating System: iOS
+Price: Premium
+Year: 2024
+
+Description:
+The iPhone 16 Pro Max is Apple's ultimate flagship smartphone with a durable titanium design and the ultra fast A18 Pro chip. It excels in professional photography and 4K video recording with its advanced camera controls and 5x optical zoom lens. Features smooth graphics performance for high end gaming, long battery life, bright OLED screen, and clean iOS software. Ideal for creators and users seeking a premium smartphone experience.

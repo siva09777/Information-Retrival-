@@ -1,0 +1,18 @@
+Name: Samsung Galaxy S25 Ultra
+Brand: Samsung
+Model: Galaxy S25 Ultra
+Category: Premium Smartphone
+Processor: Snapdragon 8 Elite
+RAM: 12 GB
+Storage: 256 GB
+Display: 6.9 inch AMOLED
+Refresh Rate: 120 Hz
+Camera: 200 MP Main Camera
+Battery: 5000 mAh
+Charging: 45W Fast Charging
+Operating System: Android
+Price: Premium
+Year: 2025
+
+Description:
+The Samsung Galaxy S25 Ultra is a top tier flagship smartphone designed for users who want high performance productivity and photography. Features include a powerful Snapdragon processor, an integrated S-Pen stylus, an ultra sharp AMOLED display with high brightness, and a quad camera system with a 200 MP primary sensor. Excellent choice for long battery life, artificial intelligence capabilities, multitasking, and premium mobile experience.

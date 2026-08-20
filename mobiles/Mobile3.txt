@@ -1,0 +1,18 @@
+Name: ASUS ROG Phone 9
+Brand: ASUS
+Model: ROG Phone 9
+Category: Gaming Smartphone
+Processor: Snapdragon 8 Elite
+RAM: 16 GB
+Storage: 512 GB
+Display: 6.78 inch AMOLED
+Refresh Rate: 185 Hz
+Camera: 50 MP Triple Camera
+Battery: 5800 mAh
+Charging: 65W HyperCharge
+Operating System: Android
+Price: High-End
+Year: 2025
+
+Description:
+The ASUS ROG Phone 9 is an elite gaming phone built for competitive mobile gaming and maximum performance. Driven by the Snapdragon 8 Elite processor with advanced thermal cooling and vapor chamber, it boasts an incredible 185 Hz refresh rate AMOLED display for ultra smooth gameplay. Outfitted with ultrasonic AirTrigger shoulder controls, custom RGB lighting, massive 5800 mAh battery, and ultra fast 65W charging. The ultimate smartphone for serious mobile gamers.

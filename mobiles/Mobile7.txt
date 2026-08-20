@@ -1,0 +1,18 @@
+Name: Xiaomi 15 Ultra
+Brand: Xiaomi
+Model: 15 Ultra
+Category: Ultra Photography Smartphone
+Processor: Snapdragon 8 Elite
+RAM: 16 GB
+Storage: 512 GB
+Display: 6.73 inch LTPO AMOLED
+Refresh Rate: 120 Hz
+Camera: 50 MP 1-inch Main Camera with Leica Optics
+Battery: 5400 mAh
+Charging: 90W HyperCharge
+Operating System: HyperOS Android
+Price: Premium
+Year: 2025
+
+Description:
+The Xiaomi 15 Ultra is an unmatched photography smartphone developed in partnership with Leica optics. Features a giant 1-inch camera sensor, periscope telephoto zoom lens, specialized photography kit attachments, and custom color science for professional DSLR-like photo quality. Complemented by Snapdragon 8 Elite high performance CPU, 512 GB large storage, gorgeous 2K AMOLED screen, fast 90W charging, and premium ceramic build.

@@ -1,0 +1,18 @@
+Name: Nothing Phone (3)
+Brand: Nothing
+Model: Phone (3)
+Category: Upper Mid-Range Smartphone
+Processor: Snapdragon 8s Gen 3
+RAM: 12 GB
+Storage: 256 GB
+Display: 6.7 inch Flexible OLED
+Refresh Rate: 120 Hz
+Camera: 50 MP Dual Camera
+Battery: 5000 mAh
+Charging: 45W Charging
+Operating System: Nothing OS Android
+Price: Upper Mid-Range
+Year: 2025
+
+Description:
+The Nothing Phone (3) combines an innovative transparent glass back design with the iconic Glyph light interface for notification alerts. Powered by a powerful Snapdragon processor with smooth Nothing OS software, it offers a clutter-free, fast user interface without bloatware. Features a bright 120 Hz OLED display, dependable 5000 mAh battery, dual 50 MP sharp cameras, and unique stylish aesthetics that stand out from conventional phones.

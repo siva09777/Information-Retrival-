@@ -1,0 +1,18 @@
+Name: Vivo X200 Pro
+Brand: Vivo
+Model: X200 Pro
+Category: Portrait Photography Smartphone
+Processor: MediaTek Dimensity 9400
+RAM: 16 GB
+Storage: 512 GB
+Display: 6.78 inch AMOLED
+Refresh Rate: 120 Hz
+Camera: 200 MP ZEISS APO Telephoto Camera
+Battery: 6000 mAh
+Charging: 90W FlashCharge
+Operating System: Funtouch OS Android
+Price: High-End
+Year: 2024
+
+Description:
+The Vivo X200 Pro is a master of portrait photography and optical zoom capabilities equipped with ZEISS lens coatings and V3 chip processing. Powered by the high speed MediaTek Dimensity 9400 chip with 16 GB RAM, it effortlessly handles intense gaming, video editing, and multi-tasking. Comes with a colossal 6000 mAh blue ocean battery for multi-day battery life, 90W fast charging, and a vivid curved AMOLED screen.

@@ -1,0 +1,18 @@
+Name: Redmi Note 14 Pro+
+Brand: Xiaomi Redmi
+Model: Note 14 Pro+
+Category: Budget Smartphone
+Processor: Snapdragon 7s Gen 3
+RAM: 8 GB
+Storage: 256 GB
+Display: 6.67 inch AMOLED
+Refresh Rate: 120 Hz
+Camera: 200 MP OIS Camera
+Battery: 6200 mAh
+Charging: 90W Fast Charging
+Operating System: HyperOS Android
+Price: Budget
+Year: 2024
+
+Description:
+The Redmi Note 14 Pro+ is the ultimate budget value champion phone featuring a massive 6200 mAh silicone carbon battery for long battery life lasting over two full days. Offers robust IP68 water and dust resistance, durable curved Gorilla Glass, 90W fast charging, sharp 200 MP camera for affordable high resolution photos, and reliable everyday mobile performance for budget-conscious buyers seeking premium features at an accessible price.
